@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# Large datasets
+data/raw/*.csv
+data/processed/*.csv
+
+# Database
+*.db
+
+# Python temporary files
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
